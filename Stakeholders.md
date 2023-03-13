@@ -1,0 +1,7 @@
+| Person                   | Role                                                                                                                         | Email                      |
+|--------------------------|------------------------------------------------------------------------------------------------------------------------------|----------------------------|
+| Levent Önder L.          | Mail processor and end-user of the system. Levent is responsible for P1 building (7 institutes with more than 5,000 people). | l.onder@fontys.nl          |
+| Simon Bergmans S.P.C.G.  | Mail processor and end-user of the system. Simon is coordinator of Fontys Tilburg.                                           | s.bergmans@fontys.nl       |
+| Roij, Jacques J.J.A de   | Product Owner and contact between the software team and end-users.                                                           | j.deroij@fontys.nl         |
+| Beer, Patrick P.J.F. de  | Coordinator of the software stream of FHICT. Is responsible for long-term projects within Fontys.                            | p.debeer@fontys.nl         |
+| Wesseling, Sander S.W.J. | Knowledge Owner                                                                                                              | sander.wesseling@fontys.nl |
