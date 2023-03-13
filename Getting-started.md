@@ -3,7 +3,7 @@
 * .NET CORE 3.1
 * Node v???
 * Git
-* SQL server management studio
+* SQL server management studio 19
 * NPM v???
 
 ## ⚒️ Development
