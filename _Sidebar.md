@@ -16,6 +16,6 @@
 [**Introduction API**](https://github.com/FontysIPost/FIPost/wiki/Introduction-api)
 - [**api-gateway**](https://github.com/FontysIPost/FIPost/wiki/api-gateway)
 - [**authentication-service**](https://github.com/FontysIPost/FIPost/wiki/authentication-service)
-- [**Pakketservice**](https://github.com/FontysIPost/FIPost/wiki/pakketservice)
+- [**pakketservice**](https://github.com/FontysIPost/FIPost/wiki/pakketservice)
 - [**Locatie-service**](https://github.com/FontysIPost/FIPost/wiki/Locatie-service)
 - [**Personeel-service**](https://github.com/FontysIPost/FIPost/wiki/Personeel-service)
