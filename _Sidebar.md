@@ -7,10 +7,10 @@
 
 ## Microservice Architecture
 [**Introduction C4**](https://github.com/FontysIPost/FIPost/wiki/Introduction-c4)
-- [**Context**](https://github.com/FontysIPost/FIPost/wiki/Context)
-- [**Container**](https://github.com/FontysIPost/FIPost/wiki/Container)
-- [**Component**](https://github.com/FontysIPost/FIPost/wiki/Component)
-- [**Code**](https://github.com/FontysIPost/FIPost/wiki/Code)
+- [**1. Context**](https://github.com/FontysIPost/FIPost/wiki/Context)
+- [**2. Container**](https://github.com/FontysIPost/FIPost/wiki/Container)
+- [**3. Component**](https://github.com/FontysIPost/FIPost/wiki/Component)
+- [**4. Code**](https://github.com/FontysIPost/FIPost/wiki/Code)
 
 ## API documents & services
 [**Introduction API**](https://github.com/FontysIPost/FIPost/wiki/Introduction-api)
