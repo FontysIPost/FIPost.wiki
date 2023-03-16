@@ -1,6 +1,21 @@
 ![](https://github.com/FontysIPost/FIPost/blob/master/resources/logo.png)
 
 # Fontys Internal Post
-- [**Home**](https://github.com/FontysIPost/FIPost/wiki/Home)
+[**Home**](https://github.com/FontysIPost/FIPost/wiki/Home)
 - [**Stakeholder**](https://github.com/FontysIPost/FIPost/wiki/Stakeholders)
 - [**Getting started**](https://github.com/FontysIPost/FIPost/wiki/Getting-started)
+
+## Architecture
+[**Introduction C4**](https://github.com/FontysIPost/FIPost/wiki/Introduction-c4)
+- [**Context**](https://github.com/FontysIPost/FIPost/wiki/Context)
+- [**Container**](https://github.com/FontysIPost/FIPost/wiki/Container)
+- [**Component**](https://github.com/FontysIPost/FIPost/wiki/Component)
+- [**Code**](https://github.com/FontysIPost/FIPost/wiki/Code)
+
+## API documents
+[**Introduction API**](https://github.com/FontysIPost/FIPost/wiki/Introduction-api)
+- [**api-gateway**](https://github.com/FontysIPost/FIPost/wiki/api-gateway)
+- [**authentication-service**](https://github.com/FontysIPost/FIPost/wiki/authentication-service)
+- [**Pakketservice**](https://github.com/FontysIPost/FIPost/wiki/pakketservice)
+- [**Locatie-service**](https://github.com/FontysIPost/FIPost/wiki/Locatie-service)
+- [**Personeel-service**](https://github.com/FontysIPost/FIPost/wiki/Personeel-service)
