@@ -1,11 +1,13 @@
 ## ⚙️ Prerequisite
 * Your favourite IDE
-* .NET CORE 3.1
-* Node v14.15.5
+* .NET Core 3.1
 * Git
 * SQL server management studio 19
+* Node v14.15.5
 * NPM v6.14.11
 
+optional:
+* [NVM](https://github.com/coreybutler/nvm-windows/releases) (Node Version Manager)
 ## ⚒️ Development
 Clone the repository:
 ```sh
