@@ -20,5 +20,5 @@
 - [**Locatie-service**](https://github.com/FontysIPost/FIPost/wiki/Locatie-service)
 - [**Personeel-service**](https://github.com/FontysIPost/FIPost/wiki/Personeel-service)
 
-## DevSecOps Deployment & Release 
+## DevOps Deployment & Release 
 [**Introduction release management**](https://github.com/FontysIPost/FIPost/wiki/Release-management)
