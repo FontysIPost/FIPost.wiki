@@ -22,7 +22,7 @@
 
 ## DevOps Deployment & Release 
 [**Introduction release management**](https://github.com/FontysIPost/FIPost/wiki/Release-management)
-- [**Development**](https://github.com/FontysIPost/FIPost/wiki/Development)
-- [**Testing**](https://github.com/FontysIPost/FIPost/wiki/Testing)
-- [**Acceptance**](https://github.com/FontysIPost/FIPost/wiki/Acceptance)
-- [**Production**](https://github.com/FontysIPost/FIPost/wiki/Production)
+- [**1. Development**](https://github.com/FontysIPost/FIPost/wiki/Development)
+- [**2. Testing**](https://github.com/FontysIPost/FIPost/wiki/Testing)
+- [**3. Acceptance**](https://github.com/FontysIPost/FIPost/wiki/Acceptance)
+- [**4. Production**](https://github.com/FontysIPost/FIPost/wiki/Production)
