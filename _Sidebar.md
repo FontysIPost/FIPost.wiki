@@ -19,3 +19,6 @@
 - [**pakketservice**](https://github.com/FontysIPost/FIPost/wiki/pakketservice)
 - [**Locatie-service**](https://github.com/FontysIPost/FIPost/wiki/Locatie-service)
 - [**Personeel-service**](https://github.com/FontysIPost/FIPost/wiki/Personeel-service)
+
+## Release Management
+[*Introduction release management*](https://github.com/FontysIPost/FIPost/wiki/Release-management)
