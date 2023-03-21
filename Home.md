@@ -12,10 +12,10 @@ This project is part of a long term pilot and is supposed to be developed over m
 
 
 ### 📐Stack
-- **Node version:** ??
-- **NPM version:** ??
-- **Frontend:** VueJS - HTML/SCSS/JavaScript and TypeScript
-- **Backend:** .NET Core 3.1 C#
+- **Node version:** 14.15.5
+- **NPM version:** 6.14.11
+- **Frontend:** [VueJS](https://vuejs.org/guide/introduction.html) - HTML/[SCSS](https://sass-lang.com/documentation/syntax)/JavaScript and [TypeScript](https://www.typescriptlang.org/docs/)
+- **Backend:** [.NET Core 3.1](https://download.visualstudio.microsoft.com/download/pr/b70ad520-0e60-43f5-aee2-d3965094a40d/667c122b3736dcbfa1beff08092dbfc3/dotnet-sdk-3.1.426-win-x64.exe)
 
 ### 📁 Structure and services
 - [./ui/](https://github.com/FontysIPost/FIPost/tree/master/ui) Frontend UI of Fontys Internal Post system
