@@ -1,0 +1,1 @@
+When the demo is accepted by stakeholders , we merge the release branch to the master branch and also triggered the Continious Delivery (CD) for deployment to the servers. making it available to all users of the system.
