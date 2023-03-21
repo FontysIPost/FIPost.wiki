@@ -1,0 +1,1 @@
+When we have added enough features in the dev branch, we merge them to the demo/release branch. This is to engage stakeholders for an acceptance test to test the product in that environment to see if it meets their expectations.
