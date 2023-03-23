@@ -19,11 +19,15 @@ git clone --recursive https://github.com/FontysIPost/FIPost.git
 # To switch node version: nvm use v14.15.5
 npm i
 ```
-3.  Run the frontend UI and open `http://localhost:8080/` when ready:
+3. Copy `.env.example` and past it as `.env` and populate these ports
+```dotenv
+VUE_APP_API_GATEWAY=https://Localhost:44311
+VUE_APP_U
+4.  Run the frontend UI and open `http://localhost:8080/` when ready:
 ```sh
 npm run serve
 ```
-4. Create a `MSSQL` Database and navigate to three `appsettings.Development.json` in `./locatie-service`, `./pakketservice` and `./personeel-service` and put your credentials:
+5. Create a `MSSQL` Database and navigate to three `appsettings.Development.json` in `./locatie-service`, `./pakketservice` and `./personeel-service` and put your credentials:
 ```json
 {
   "ConnectionString": "Server=;Database=;User Id=;Password=;",
@@ -36,7 +40,7 @@ npm run serve
   }
 }
 ```
-5. In order to access the application, you have to create your login details into table `Person`. Then you can login after you complete the last step.
+6. In order to access the application, you have to create your login details into table `Person`. Then you can login after you complete the last step.
 
-6. Run all the following services, `personeel-service: IIS Express`, `PakketService: IIS Express`, `LocatieService: IIS Express`, `authentication-service: IIS Express` and `api-gateway: IIS Express`
+7. Run all the following services, `personeel-service: IIS Express`, `PakketService: IIS Express`, `LocatieService: IIS Express`, `authentication-service: IIS Express` and `api-gateway: IIS Express`
 
