@@ -3,6 +3,7 @@
 * .NET Core 3.1
 * Git
 * SQL server management studio 19
+* Cisco AnyConnect (Fontys students connecting their MSSQL database)
 * Node v14.15.5
 * NPM v6.14.11
 
