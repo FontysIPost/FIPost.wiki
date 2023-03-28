@@ -28,7 +28,7 @@ VUE_APP_U
 ```sh
 npm run serve
 ```
-5. Create a `MSSQL` Database and navigate to three `appsettings.Development.json` in `./locatie-service`, `./pakketservice` and `./personeel-service` and put your credentials:
+5. Create a `MSSQL` Database and navigate to three `appsettings.Development.json` in `./LocationService`, `./pakketservice` and `./EmployeeService` and put your credentials:
 ```json
 {
   "ConnectionString": "Server=;Database=;User Id=;Password=;",
