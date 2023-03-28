@@ -43,5 +43,5 @@ npm run serve
 ```
 6. In order to access the application, you have to create your login details into table `Person`. Then you can login after you complete the last step.
 
-7. Run all the following services, `personeel-service: IIS Express`, `PakketService: IIS Express`, `LocatieService: IIS Express`, `authentication-service: IIS Express` and `api-gateway: IIS Express`
+7. Run all the following services, `EmployeeService: IIS Express`, `PakketService: IIS Express`, `LocationService: IIS Express`, `authentication-service: IIS Express` and `api-gateway: IIS Express`
 
