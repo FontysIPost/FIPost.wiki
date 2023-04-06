@@ -22,6 +22,8 @@ git clone --recursive https://github.com/FontysIPost/FIPost.git
 # nvm install v14.15.5
 # nvm use v14.15.5
 npm i
+# To install the correct npm version:
+# npm install -g npm@6.14.11
 ```
 3. Copy `.env.example` and past it as `.env` and populate these ports
 ```dotenv
