@@ -1,6 +1,6 @@
 ## ⚙️ Prerequisite
 * Your favourite IDE
-* .NET Core 3.1
+* .NET 6
 * Git
 * SQL server management studio 19
 * Cisco AnyConnect (Fontys students connecting their MSSQL database)
