@@ -9,9 +9,7 @@
 
 optional:
 * [NVM](https://github.com/coreybutler/nvm-windows/releases) (Node Version Manager)
-```
 
-```
 ## ⚒️ Development
 1.  Clone the repository:
 ```sh
@@ -20,7 +18,9 @@ git clone --recursive https://github.com/FontysIPost/FIPost.git
 2.  Navigate to `./ui` folder and install dependencies:
 ```sh
 # Check which node you're using: node -v
-# To switch node version: nvm use v14.15.5
+# To install and switch node version: 
+# nvm install v14.15.5
+# nvm use v14.15.5
 npm i
 ```
 3. Copy `.env.example` and past it as `.env` and populate these ports
