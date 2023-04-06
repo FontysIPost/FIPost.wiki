@@ -17,7 +17,7 @@ git clone --recursive https://github.com/FontysIPost/FIPost.git
 ```
 2.  Navigate to `./ui` folder and install dependencies:
 ```sh
-# Check which node you're using: node -v
+# Check which node/npm you're using: `node -v` and/or `npm -v`
 # To install and switch node version: 
 # nvm install v14.15.5
 # nvm use v14.15.5
