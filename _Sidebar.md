@@ -18,7 +18,7 @@
 - [**authentication-service**](https://github.com/FontysIPost/FIPost/wiki/authentication-service)
 - [**pakketservice**](https://github.com/FontysIPost/FIPost/wiki/pakketservice)
 - [**Locatie-service**](https://github.com/FontysIPost/FIPost/wiki/Locatie-service)
-- [**Personeel-service**](https://github.com/FontysIPost/FIPost/wiki/Personeel-service)
+- [**EmployeeService**](https://github.com/FontysIPost/FIPost/wiki/Personeel-service)
 
 ## DevOps Deployment & Release 
 [**Introduction release management**](https://github.com/FontysIPost/FIPost/wiki/Release-management)
