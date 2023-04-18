@@ -6,6 +6,7 @@
 * Cisco AnyConnect (Fontys students connecting their MSSQL database)
 * Node v14.15.5
 * NPM v6.14.11
+* Java 11+ (OWASP ZAP security testing program)
 
 optional:
 * [NVM](https://github.com/coreybutler/nvm-windows/releases) (Node Version Manager)
@@ -50,4 +51,16 @@ npm run serve
 6. In order to access the application, you have to create your login details into table `Person`. Then you can login after you complete the last step.
 
 7. Run all the following services, `EmployeeService: IIS Express`, `PakketService: IIS Express`, `LocationService: IIS Express`, `authentication-service: IIS Express` and `api-gateway: IIS Express`
+
+## 🪲Security Testing
+1. In order to use OWASP ZAP, follow the [install](https://www.zaproxy.org/getting-started/) steps from OWASP. Make sure to have JRE 11+!
+2. Open de app and change the port to `8081` in `Tools > Options > Network > Local Servers/Proxies` (default 8080 but vue is already using that)
+3. Click the Quick Start tab of the Workspace Window.
+4. Click the large Automated Scan button.
+5. In the URL to attack text box, enter the full URL of the web application you want to attack.
+```
+http://localhost:8080/
+```
+6. Click the Attack
+ZAP will proceed to crawl the web application with its spider and passively scan each page it finds. Then ZAP will use the active scanner to attack all of the discovered pages, functionality, and parameters.
 
