@@ -62,5 +62,6 @@ npm run serve
 http://localhost:8080/
 ```
 6. Click the Attack
+
 ZAP will proceed to crawl the web application with its spider and passively scan each page it finds. Then ZAP will use the active scanner to attack all of the discovered pages, functionality, and parameters.
 
