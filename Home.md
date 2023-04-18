@@ -15,7 +15,7 @@ This project is part of a long term pilot and is supposed to be developed over m
 - **Node version:** 14.15.5
 - **NPM version:** 6.14.11
 - **Frontend:** [VueJS](https://vuejs.org/guide/introduction.html) - HTML/[SCSS](https://sass-lang.com/documentation/syntax)/JavaScript and [TypeScript](https://www.typescriptlang.org/docs/)
-- **Backend:** [.NET Core 3.1](https://download.visualstudio.microsoft.com/download/pr/b70ad520-0e60-43f5-aee2-d3965094a40d/667c122b3736dcbfa1beff08092dbfc3/dotnet-sdk-3.1.426-win-x64.exe)
+- **Backend:** [.NET 6](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-6.0.408-windows-x64-installer)
 
 ### 📁 Structure and services
 - [./ui/](https://github.com/FontysIPost/FIPost/tree/master/ui) Frontend UI of Fontys Internal Post system
@@ -23,4 +23,4 @@ This project is part of a long term pilot and is supposed to be developed over m
 - [./authentication-service/](https://github.com/FontysIPost/FIPost/tree/master/authentication-service) Login service
 - [./pakketservice/](https://github.com/FIPost/tree/master/pakketservice) Post, Letter and package management
 - [./Locatie-service/](https://github.com/FontysIPost/FIPost/tree/master/locatieservice) Track and trace and location register
-- [./Personeel-service/](https://github.com/FontysIPost/FIPost/tree/master/personeel-service) Employee management for package registration
+- [./EmployeeService/](https://github.com/FontysIPost/FIPost/tree/master/personeel-service) Employee management for package registration
