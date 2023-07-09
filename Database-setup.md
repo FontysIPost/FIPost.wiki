@@ -31,7 +31,7 @@ Copy these values:
 | b04b6030-8133-42b1-b192-e138f4a9abe7  | Eindhoven | 1        |
 | 75e668e5-07ed-4473-baf8-eb49a512cae3  | Venlo     | 1        |
 
-> We use [GUID generator](https://www.uuidgenerator.net/guid) to generate [UUID](https://www.mparticle.com/blog/what-is-a-uuid/) for the `Id's`
+> We use [GUID generator](https://www.uuidgenerator.net/guid) to generate [UUID](https://www.mparticle.com/blog/what-is-a-uuid/) for the `Id's`.
 
 ## 3. `buildings` table
 Copy these values:
