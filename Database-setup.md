@@ -16,7 +16,7 @@ These are the tables you need for this app, if correct, down below is the data y
 
 Need minimal of 2 rows for (to make sense) for register and receiver. Best would be to make accounts for each Fontys developers.
 
-Also do not manually add `Id` it will do that automatically. Else error!
+Also do not manually add `Id`, it will do that automatically. Else error!
 
 ![](https://i.imgur.com/Dmq1Wlf.png)
 >You can user your own info.
