@@ -9,7 +9,7 @@ it will display `buildings`, `cities`, `Package`, `Person`, `rooms`, and `Ticket
 
 >Rider IDE in build database and SQL server management studio 19 (same result)
 
-These are the tables you need for this app, after that down below is the data you need to actually make the app functional.
+These are the tables you need for this app, if correct, down below is the data you need to actually make the app run functional.
 
 ## 1. `Person` table
 `0 = Admin` and `1 = Employee` role for different access.
@@ -54,10 +54,13 @@ Notice that `BuildingId` is the foreign key for the primary key `Id` in `buildin
 | e8fe6252-9086-4e82-b6e6-c07dfbfd2360  | A2    | 3e63db63-e369-40b7-a220-2a3abaab996e | 1        |
 
 
-## 4. `rooms` table
+## 5. `Package` table
 Copy these values:
 
 Notice that `CollectionPointId` is the foreign key for the primary key `Id` in `rooms` table.
 | Id                                    | ReceiverId | CollectionPointId                    | Sender | Name | RouteFinished |
 | :-----------------------------------: |:----------:|:------------------------------------:| :----: | :--- |:-------------:|
 | d83f73ce-6994-475f-9204-3232e02cc4d4  | 1          | 02de426e-7fd3-4a05-8c89-79b91b88f400 | Henk   | iPad | 0             |
+
+***
+# Result
