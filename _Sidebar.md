@@ -12,7 +12,7 @@
 - [**3. Component**](https://github.com/FontysIPost/FIPost/wiki/Component)
 - [**4. Code**](https://github.com/FontysIPost/FIPost/wiki/Code)
 
-[DATABASE](https://github.com/FontysIPost/FIPost/wiki/Database)
+[DATABASE setup](https://github.com/FontysIPost/FIPost/wiki/Database-setup)
 
 ## API documents & services
 [**Introduction API**](https://github.com/FontysIPost/FIPost/wiki/Introduction-api)
