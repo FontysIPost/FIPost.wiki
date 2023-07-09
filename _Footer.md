@@ -1,1 +1,1 @@
-Made 💖 by Giang - [Extiriority](https://github.com/Extiriority)
+Wiki made 💖 by Giang - [Extiriority](https://github.com/Extiriority)
