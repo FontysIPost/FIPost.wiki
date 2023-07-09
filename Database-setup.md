@@ -19,7 +19,9 @@ Need minimal of 2 rows for (to make sense) for register and receiver. Best would
 Also do not manually add `Id` it will do that automatically. Else error!
 
 ![](https://i.imgur.com/Dmq1Wlf.png)
->You can user your own info
+>You can user your own info.
+
+> with the first step, you can login and see the dashboard.
 
 ## 2. `cities` table
 Copy these values:
