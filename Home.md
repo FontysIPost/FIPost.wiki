@@ -12,8 +12,8 @@ This project is part of a long term pilot and is supposed to be developed over m
 
 
 ### 📐Stack
-- **Node version:** 14.15.5
-- **NPM version:** 6.14.11
+- **Node version:** 14.17.6
+- **NPM version:** 6.14.15
 - **Frontend:** [VueJS](https://vuejs.org/guide/introduction.html) - HTML/[SCSS](https://sass-lang.com/documentation/syntax)/JavaScript and [TypeScript](https://www.typescriptlang.org/docs/)
 - **Backend:** [.NET 6](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-6.0.408-windows-x64-installer)
 
