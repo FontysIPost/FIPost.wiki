@@ -5,8 +5,8 @@
 * Git
 * SQL server management studio 19
 * Cisco AnyConnect (Fontys students connecting their MSSQL database)
-* Node v14.15.5
-* NPM v6.14.11
+* Node v14.17.6
+* NPM v6.14.15
 * Java 11+ (for OWASP ZAP security testing program)
 
 optional:
@@ -22,8 +22,8 @@ git clone --recursive https://github.com/FontysIPost/Frontend.git
 ```sh
 # Check which node you're using: node -v
 # Install nvm(node version manager) to quickly change node versions
-# To install node version: nvm install 14.15.5
-# To switch node version: nvm use 14.15.5
+# To install node version: nvm install 14.17.6
+# To switch node version: nvm use 14.17.6
 npm i
 ```
 3. Copy `.env.example` and paste it as `.env` and populate these ports (make sure it's in the root directory of the `Frontend`):
