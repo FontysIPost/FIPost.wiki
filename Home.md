@@ -1,4 +1,4 @@
-# 🏁 Welcome to FIPost the open-source, Fontys internal post platform.
+## 🏁 Welcome to FIPost the open-source, Fontys internal post platform.
 
 This documentation is the main source of documentation for developers working with (or contributing to) the FIPost project. If this is your first time hearing about FIPost. Reading the general README in our main [repository](https://github.com/FontysIPost/FIPost) is a great start and [CONTRIBUTING](https://github.com/FontysIPost/FIPost/blob/master/.github/CONTRIBUTING.md).
 
