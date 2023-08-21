@@ -66,3 +66,4 @@ Notice that `CollectionPointId` is the foreign key for the primary key `Id` in `
 
 ***
 # Result
+See [DEMO](https://github.com/FontysIPost/FIPost/wiki/Demo) for populated data and showcase
